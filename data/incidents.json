@@ -1,0 +1,98 @@
+[
+  {
+    "id": "INC001",
+    "title": "Database connection timeout on prod-db01",
+    "description": "Production database server 192.168.1.45 is unreachable due to TCP timeout.",
+    "reported_by": "db.admin@company.com",
+    "timestamp": "2026-04-27T10:00:00Z",
+    "assigned_team": "Network Team"
+  },
+  {
+    "id": "INC002",
+    "title": "Suspicious login attempts from unknown IP",
+    "description": "Multiple brute-force login attempts detected from 10.20.30.40.",
+    "reported_by": "security@company.com",
+    "timestamp": "2026-04-27T10:15:00Z",
+    "assigned_team": "Security Team"
+  },
+  {
+    "id": "INC003",
+    "title": "Checkout service returning NullPointerException",
+    "description": "Application stack trace shows NullPointerException during checkout.",
+    "reported_by": "app.support@company.com",
+    "timestamp": "2026-04-27T10:30:00Z",
+    "assigned_team": "Application Team"
+  },
+  {
+    "id": "INC004",
+    "title": "Network switch offline in DC rack B",
+    "description": "Core switch is down and VLAN traffic is affected.",
+    "reported_by": "noc@company.com",
+    "timestamp": "2026-04-27T10:45:00Z",
+    "assigned_team": "Network Team"
+  },
+  {
+    "id": "INC005",
+    "title": "Ransomware signature detected on workstation",
+    "description": "Ransomware malware activity detected on finance workstation.",
+    "reported_by": "soc@company.com",
+    "timestamp": "2026-04-27T11:00:00Z",
+    "assigned_team": "Security Team"
+  },
+  {
+    "id": "INC006",
+    "title": "Payment gateway timeout — Stripe API 503",
+    "description": "Payment app unavailable with HTTP-503 error code.",
+    "reported_by": "payments@company.com",
+    "timestamp": "2026-04-27T11:15:00Z",
+    "assigned_team": "Application Team"
+  },
+  {
+    "id": "INC007",
+    "title": "Intermittent packet loss on VLAN 30",
+    "description": "Users report degraded network performance and packet loss.",
+    "reported_by": "network.ops@company.com",
+    "timestamp": "2026-04-27T11:30:00Z",
+    "assigned_team": "Network Team"
+  },
+  {
+    "id": "INC008",
+    "title": "Phishing email reported by 3 employees",
+    "description": "Employees reported phishing mail with suspicious links.",
+    "reported_by": "helpdesk@company.com",
+    "timestamp": "2026-04-27T11:45:00Z",
+    "assigned_team": "Security Team"
+  },
+  {
+    "id": "INC009",
+    "title": "API response slow — P95 latency 4.2s",
+    "description": "Application API is slow and showing warning latency alerts.",
+    "reported_by": "monitoring@company.com",
+    "timestamp": "2026-04-27T12:00:00Z",
+    "assigned_team": "Application Team"
+  },
+  {
+    "id": "INC010",
+    "title": "Scheduled job failed — non-production env",
+    "description": "Non-production batch job failed during nightly execution.",
+    "reported_by": "devops@company.com",
+    "timestamp": "2026-04-27T12:15:00Z",
+    "assigned_team": "Application Team"
+  },
+  {
+    "id": "INC011",
+    "title": "Minor firewall rule misconfiguration found",
+    "description": "Firewall rule misconfiguration found during audit.",
+    "reported_by": "infra@company.com",
+    "timestamp": "2026-04-27T12:30:00Z",
+    "assigned_team": "Security Team"
+  },
+  {
+    "id": "INC012",
+    "title": "DNS resolution intermittent on 10.2.0.0/16",
+    "description": "DNS intermittent issue affects internal network subnet.",
+    "reported_by": "network.admin@company.com",
+    "timestamp": "2026-04-27T12:45:00Z",
+    "assigned_team": "Network Team"
+  }
+]

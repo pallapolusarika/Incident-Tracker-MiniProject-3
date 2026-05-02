@@ -1,0 +1,223 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>IT Incident Auto-Triage Report</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 30px;
+            background-color: #f5f7fb;
+            color: #222;
+        }
+        h1 {
+            color: #2b6cb0;
+            border-bottom: 3px solid #2b6cb0;
+            padding-bottom: 10px;
+        }
+        h2 {
+            color: #2b6cb0;
+            margin-top: 30px;
+        }
+        .box {
+            background: white;
+            border: 1px solid #d6dce5;
+            padding: 15px;
+            margin-bottom: 20px;
+            border-radius: 5px;
+        }
+        ul {
+            line-height: 1.7;
+        }
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            background: white;
+            font-size: 14px;
+        }
+        th {
+            background-color: #e9eef6;
+            color: #222;
+            padding: 10px;
+            border: 1px solid #cfd6df;
+            text-align: left;
+        }
+        td {
+            padding: 10px;
+            border: 1px solid #cfd6df;
+            vertical-align: top;
+        }
+        tr:nth-child(even) {
+            background-color: #f8fafc;
+        }
+        .footer {
+            text-align: center;
+            margin-top: 25px;
+            color: #777;
+            font-size: 13px;
+        }
+    </style>
+</head>
+<body>
+
+    <h1>IT Incident Auto-Triage & Tracker Report</h1>
+
+    <div class="box">
+        <b>Generated at:</b> 2026-05-01 12:04:07
+    </div>
+
+    <h2>Summary</h2>
+    <div class="box">
+        <p><b>Total incidents processed:</b> 12</p>
+
+        <h3>Count by type</h3>
+        <ul>
+            <li><b>Network:</b> 5</li><li><b>Security:</b> 3</li><li><b>App:</b> 4</li>
+        </ul>
+
+        <h3>Count by severity</h3>
+        <ul>
+            <li><b>Critical:</b> 4</li><li><b>High:</b> 3</li><li><b>Medium:</b> 4</li><li><b>Low:</b> 1</li>
+        </ul>
+    </div>
+
+    <h2>Incident details</h2>
+    <table>
+        <tr>
+            <th>Incident ID</th>
+            <th>Title</th>
+            <th>Type</th>
+            <th>Severity</th>
+            <th>Assigned Team</th>
+            <th>Tickets</th>
+            <th>Notes</th>
+        </tr>
+        
+            <tr>
+                <td>INC001</td>
+                <td>Database connection timeout on prod-db01</td>
+                <td>Network</td>
+                <td>Critical</td>
+                <td>Network Team</td>
+                <td>ServiceNow - MOCK-SNOW-INC001<br>Jira - MOCK-JIRA-INC001<br>Azure Boards - MOCK-AZURE-INC001</td>
+                <td>None</td>
+            </tr>
+            
+            <tr>
+                <td>INC004</td>
+                <td>Network switch offline in DC rack B</td>
+                <td>Network</td>
+                <td>Critical</td>
+                <td>Network Team</td>
+                <td>ServiceNow - MOCK-SNOW-INC004<br>Jira - MOCK-JIRA-INC004<br>Azure Boards - MOCK-AZURE-INC004</td>
+                <td>None</td>
+            </tr>
+            
+            <tr>
+                <td>INC005</td>
+                <td>Ransomware signature detected on workstation</td>
+                <td>Security</td>
+                <td>Critical</td>
+                <td>Security Team</td>
+                <td>ServiceNow - MOCK-SNOW-INC005<br>Jira - MOCK-JIRA-INC005<br>Azure Boards - MOCK-AZURE-INC005</td>
+                <td>None</td>
+            </tr>
+            
+            <tr>
+                <td>INC010</td>
+                <td>Scheduled job failed — non-production env</td>
+                <td>App</td>
+                <td>Critical</td>
+                <td>Application Team</td>
+                <td>ServiceNow - MOCK-SNOW-INC010<br>Jira - MOCK-JIRA-INC010<br>Azure Boards - MOCK-AZURE-INC010</td>
+                <td>None</td>
+            </tr>
+            
+            <tr>
+                <td>INC002</td>
+                <td>Suspicious login attempts from unknown IP</td>
+                <td>Security</td>
+                <td>High</td>
+                <td>Security Team</td>
+                <td>ServiceNow - MOCK-SNOW-INC002<br>Jira - MOCK-JIRA-INC002<br>Azure Boards - MOCK-AZURE-INC002</td>
+                <td>None</td>
+            </tr>
+            
+            <tr>
+                <td>INC003</td>
+                <td>Checkout service returning NullPointerException</td>
+                <td>App</td>
+                <td>High</td>
+                <td>Application Team</td>
+                <td>ServiceNow - MOCK-SNOW-INC003<br>Jira - MOCK-JIRA-INC003<br>Azure Boards - MOCK-AZURE-INC003</td>
+                <td>None</td>
+            </tr>
+            
+            <tr>
+                <td>INC006</td>
+                <td>Payment gateway timeout — Stripe API 503</td>
+                <td>App</td>
+                <td>High</td>
+                <td>Application Team</td>
+                <td>ServiceNow - MOCK-SNOW-INC006<br>Jira - MOCK-JIRA-INC006<br>Azure Boards - MOCK-AZURE-INC006</td>
+                <td>None</td>
+            </tr>
+            
+            <tr>
+                <td>INC007</td>
+                <td>Intermittent packet loss on VLAN 30</td>
+                <td>Network</td>
+                <td>Medium</td>
+                <td>Network Team</td>
+                <td>ServiceNow - MOCK-SNOW-INC007<br>Jira - MOCK-JIRA-INC007<br>Azure Boards - MOCK-AZURE-INC007</td>
+                <td>None</td>
+            </tr>
+            
+            <tr>
+                <td>INC008</td>
+                <td>Phishing email reported by 3 employees</td>
+                <td>Security</td>
+                <td>Medium</td>
+                <td>Security Team</td>
+                <td>ServiceNow - MOCK-SNOW-INC008<br>Jira - MOCK-JIRA-INC008<br>Azure Boards - MOCK-AZURE-INC008</td>
+                <td>None</td>
+            </tr>
+            
+            <tr>
+                <td>INC009</td>
+                <td>API response slow — P95 latency 4.2s</td>
+                <td>App</td>
+                <td>Medium</td>
+                <td>Application Team</td>
+                <td>ServiceNow - MOCK-SNOW-INC009<br>Jira - MOCK-JIRA-INC009<br>Azure Boards - MOCK-AZURE-INC009</td>
+                <td>None</td>
+            </tr>
+            
+            <tr>
+                <td>INC012</td>
+                <td>DNS resolution intermittent on 10.2.0.0/16</td>
+                <td>Network</td>
+                <td>Medium</td>
+                <td>Network Team</td>
+                <td>ServiceNow - MOCK-SNOW-INC012<br>Jira - MOCK-JIRA-INC012<br>Azure Boards - MOCK-AZURE-INC012</td>
+                <td>None</td>
+            </tr>
+            
+            <tr>
+                <td>INC011</td>
+                <td>Minor firewall rule misconfiguration found</td>
+                <td>Network</td>
+                <td>Low</td>
+                <td>Security Team</td>
+                <td>ServiceNow - MOCK-SNOW-INC011<br>Jira - MOCK-JIRA-INC011<br>Azure Boards - MOCK-AZURE-INC011</td>
+                <td>None</td>
+            </tr>
+            
+    </table>
+
+    <div class="footer">
+        IT Incident Auto-Triage & Tracker - Mini Project 3
+    </div>
+
+</body>
+</html>
